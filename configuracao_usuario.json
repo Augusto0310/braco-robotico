@@ -1,0 +1,21 @@
+{
+  "axis": [
+    "0",
+    "2",
+    "3",
+    "1"
+  ],
+  "invert": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "buttons": {
+    "gravar": "2",
+    "reproduzir": "3",
+    "parar": "1"
+  },
+  "speed": 35,
+  "deadzone": 0.17
+}
